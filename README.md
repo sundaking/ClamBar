@@ -68,6 +68,8 @@ open -a ClamBar
 ## Related menu bar apps
 
 - **[GDriveBar](https://github.com/sundaking/GDriveBar)** — lightweight native macOS menu bar wrapper for mounting Google Drive via `rclone` + FUSE-T
+- **[TunnelBar](https://github.com/sundaking/TunnelBar)** — lightweight native macOS menu bar manager for persistent SSH port-forwarding tunnels from `~/.ssh/config`
+- **[PortBar](https://github.com/sundaking/PortBar)** — zero-dependency native macOS menu bar monitor and process killer for local listening TCP dev ports
 
 ## License
 
