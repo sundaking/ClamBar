@@ -6,6 +6,10 @@
 
 <p align="center">A lightweight, <strong>on-demand</strong> native macOS menu bar wrapper for <a href="https://www.clamav.net/">ClamAV</a>.</p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="ClamBar menu" width="320">
+</p>
+
 - **Native Swift / AppKit** (`LSUIElement`, no Dock icon, ~25 MB RAM while open, **0 MB** when closed)
 - **Strictly on-demand:** never installs or runs `clamd`, `freshclam -d`, or any LaunchDaemon
 - **Works with MacPorts & Homebrew:** auto-detects `clamscan` and `freshclam` in `/opt/local/bin`, `/opt/homebrew/bin`, and `/usr/local/bin`
