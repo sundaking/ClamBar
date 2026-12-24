@@ -1,6 +1,10 @@
-# ClamBar
+<p align="center">
+  <img src="assets/icon.png" alt="ClamBar icon" width="128" height="128">
+</p>
 
-A lightweight, **on-demand** native macOS menu bar wrapper for [ClamAV](https://www.clamav.net/).
+<h1 align="center">ClamBar</h1>
+
+<p align="center">A lightweight, <strong>on-demand</strong> native macOS menu bar wrapper for <a href="https://www.clamav.net/">ClamAV</a>.</p>
 
 - **Native Swift / AppKit** (`LSUIElement`, no Dock icon, ~25 MB RAM while open, **0 MB** when closed)
 - **Strictly on-demand:** never installs or runs `clamd`, `freshclam -d`, or any LaunchDaemon
@@ -56,6 +60,10 @@ cd ClamBar
 ./build.sh
 open -a ClamBar
 ```
+
+## Related menu bar apps
+
+- **[GDriveBar](https://github.com/sundaking/GDriveBar)** — lightweight native macOS menu bar wrapper for mounting Google Drive via `rclone` + FUSE-T
 
 ## License
 
