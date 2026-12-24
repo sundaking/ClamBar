@@ -1,0 +1,5 @@
+ClamBar.app/
+.DS_Store
+*.zip
+*.dmg
+*.log
